@@ -13,7 +13,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Victor Garciasssssssssssssss | Diseñador Gráfico',
+  title: 'Victor Garcias | Diseñador Gráfico',
   description: 'Portafolio profesional de diseño gráfico - Branding, Editorial, Packaging y Diseño Digital',
   generator: 'v0.app',
   icons: {
